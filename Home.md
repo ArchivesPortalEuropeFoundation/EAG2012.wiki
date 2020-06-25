@@ -34,6 +34,6 @@ GitHub includes a [list view] (https://github.com/ArchivesPortalEuropeFoundation
 * [Control area] (link pending)
 
 ### Grouped by type of element or change
-* [Formatting in EAG] (link pending)
+* [Formatting in EAG](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/issues?q=is%3Aissue+is%3Aopen+label%3A%22Formatting+in+EAG%22)
 * [Name elements] (link pending)
 * [Identifier elements] (link pending)
