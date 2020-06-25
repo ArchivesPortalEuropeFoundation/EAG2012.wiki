@@ -15,3 +15,25 @@ the revision of EAG2012 will kick off during the second half of 2020, aiming at 
 
 ## Additional context
 EAG2012 goes along with the International Standard for Describing Institutions with Archival Holdings ([ISDIAH](https://www.ica.org/en/isdiah-international-standard-describing-institutions-archival-holdings)) published by the International Council on Archives. In addition to the (technical) schema in [XSD](http://www.archivesportaleurope.net/Portal/profiles/eag_2012.xsd) as well as [RNC and RNG](http://wiki.archivesportaleurope.net/images/4/4b/EAG_2012_rnc_and_rng_files.zip) formats, there is a [Tag Library](http://www.archivesportaleuropefoundation.eu/images/docs/EAG2012_TagLibrary.html) available online with descriptions, examples of use and examples of encoding for all current EAG2012 elements. 
+
+## Current issues
+GitHub includes a [list view] (https://github.com/ArchivesPortalEuropeFoundation/EAG2012/issues) of all current issues. In addition, this current page presents various options to group these issues for ease of access.
+
+### Grouped by EAG2012 sections
+* [`<control>` and its subelements] (link pending)
+* [`<identity>` and its subelements] (link pending)
+* [`<desc>` and its subelements] (link pending)
+* [`<relations>` and its subelements] (link pending)
+
+### Grouped by ISDIAH areas
+* [Identity area] (link pending)
+* [Contact area] (link pending)
+* [Description area] (link pending)
+* [Access area] (link pending)
+* [Services area] (link pending)
+* [Control area] (link pending)
+
+### Grouped by type of element or change
+* [Formatting in EAG] (link pending)
+* [Name elements] (link pending)
+* [Identifier elements] (link pending)
