@@ -20,20 +20,20 @@ EAG2012 goes along with the International Standard for Describing Institutions w
 GitHub includes a [list view] (https://github.com/ArchivesPortalEuropeFoundation/EAG2012/issues) of all current issues. In addition, this current page presents various options to group these issues for ease of access.
 
 ### Grouped by EAG2012 sections
-* [`<control>` and its subelements] (link pending)
-* [`<identity>` and its subelements] (link pending)
-* [`<desc>` and its subelements] (link pending)
-* [`<relations>` and its subelements] (link pending)
+* [`<control>` and its subelements](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/%3Ccontrol%3E%20and%20subelements)
+* [`<identity>` and its subelements](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/%3Cidentity%3E%20and%20subelements)
+* [`<desc>` and its subelements](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/%3Cdesc%3E%20and%20subelements)
+* [`<relations>` and its subelements](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/%3Crelations%3E%20and%20subelements)
 
 ### Grouped by ISDIAH areas
-* [Identity area] (link pending)
-* [Contact area] (link pending)
-* [Description area] (link pending)
-* [Access area] (link pending)
-* [Services area] (link pending)
-* [Control area] (link pending)
+* [Identity area](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/ISDIAH%20Identity%20area)
+* [Contact area](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/ISDIAH%20Contact%20area)
+* [Description area](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/ISDIAH%20Description%20area)
+* [Access area](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/ISDIAH%20Access%20area)
+* [Services area](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/ISDIAH%20Services%20area)
+* [Control area](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/ISDIAH%20Control%20area)
 
 ### Grouped by type of element or change
 * [Formatting in EAG](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/issues?q=is%3Aissue+is%3Aopen+label%3A%22Formatting+in+EAG%22)
-* [Name elements] (link pending)
-* [Identifier elements] (link pending)
+* [Name elements](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/Name%20elements)
+* [Identifier elements](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/Identifier%20elements)
