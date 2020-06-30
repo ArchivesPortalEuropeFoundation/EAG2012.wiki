@@ -34,6 +34,6 @@ GitHub includes a [list view] (https://github.com/ArchivesPortalEuropeFoundation
 * [Control area](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/ISDIAH%20Control%20area)
 
 ### Grouped by type of element or change
-* [Formatting in EAG](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/issues?q=is%3Aissue+is%3Aopen+label%3A%22Formatting+in+EAG%22)
+* [Elements with formatting options](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/Elements%20with%20formatting)
 * [Name elements](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/Name%20elements)
 * [Identifier elements](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/Identifier%20elements)
