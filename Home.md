@@ -17,21 +17,31 @@ the revision of EAG2012 will kick off during the second half of 2020, aiming at 
 EAG2012 goes along with the International Standard for Describing Institutions with Archival Holdings ([ISDIAH](https://www.ica.org/en/isdiah-international-standard-describing-institutions-archival-holdings)) published by the International Council on Archives. In addition to the (technical) schema in [XSD](http://www.archivesportaleurope.net/Portal/profiles/eag_2012.xsd) as well as [RNC and RNG](http://wiki.archivesportaleurope.net/images/4/4b/EAG_2012_rnc_and_rng_files.zip) formats, there is a [Tag Library](http://www.archivesportaleuropefoundation.eu/images/docs/EAG2012_TagLibrary.html) available online with descriptions, examples of use and examples of encoding for all current EAG2012 elements. 
 
 ## Current issues
-GitHub includes a [list view] (https://github.com/ArchivesPortalEuropeFoundation/EAG2012/issues) of all current issues. In addition, this current page presents various options to group these issues for ease of access.
+GitHub includes a [list view](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/issues) of all current issues. In addition, this current page presents various options to group these issues for ease of access.
 
 ### Grouped by EAG2012 sections
 * [`<control>` and its subelements](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/%3Ccontrol%3E%20and%20subelements)
+  * These are elements that contain information concerning the EAG XML file itself and its maintenance.
 * [`<identity>` and its subelements](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/%3Cidentity%3E%20and%20subelements)
+  * These are elements to identify the institution with archival holdings (identifiers, names, types).
 * [`<desc>` and its subelements](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/%3Cdesc%3E%20and%20subelements)
+  * These are elements to describe the institution with archival holdings and its services (contact details, history, holdings, etc.)
 * [`<relations>` and its subelements](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/%3Crelations%3E%20and%20subelements)
+  * These are elements that put the institution with archival holdings in relation to other institutions and other resources.
 
 ### Grouped by ISDIAH areas
 * [Identity area](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/ISDIAH%20Identity%20area)
+  * This area includes information which uniquely identifies the institution with archival holdings and which defines standardised access points
 * [Contact area](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/ISDIAH%20Contact%20area)
+  * This includes information on how to contact the institution with archival holdings
 * [Description area](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/ISDIAH%20Description%20area)
+  * This includes  information about the history, current structure and collecting policies of the institution with archival holdings
 * [Access area](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/ISDIAH%20Access%20area)
+  * This includes information about how to access the institution with archival holdings: public opening hours, any restrictions to access, etc.
 * [Services area](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/ISDIAH%20Services%20area)
+  * This includes information about the technical services offered by the institution with archival holdings
 * [Control area](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/ISDIAH%20Control%20area)
+  * This includes a unique identification of the description of the institution with archival holdings and information on how, when and by which agency the description was created and maintained 
 
 ### Grouped by type of element or change
 * [Elements with formatting options](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/labels/Elements%20with%20formatting)
