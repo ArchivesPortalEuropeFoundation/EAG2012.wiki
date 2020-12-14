@@ -1,5 +1,4 @@
 * [Timeline](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/wiki#timeline)
 * [Additional context](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/wiki#additional-context)
 * [All current issues](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/issues)
-* [Grouped by EAG2012 sections and ISDIAH areas](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/wiki#grouped-by-eag2012-sections-and-isdiah-areas)
-* [Grouped by type of element or change](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/wiki#grouped-by-type-of-element-or-change)
+* [More information](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/wiki#more-information)
