@@ -1,4 +1,3 @@
-# Major revision of EAG2012 - Current issues
 GitHub includes a [list view](https://github.com/ArchivesPortalEuropeFoundation/EAG2012/issues) of all current issues. In addition, this current page presents various options to group these issues for ease of access.
 
 ## Grouped by EAG2012 sections and ISDIAH areas
